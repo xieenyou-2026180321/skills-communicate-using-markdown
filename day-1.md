@@ -6,5 +6,6 @@
   ```yaml
 - name: Checkout
   -   uses: actions/checkout@v2
-  
+  ```
+
 ![Cloudy morning](https://octodex.github.com/images/cloud.jpg)
